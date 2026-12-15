@@ -55,4 +55,4 @@ nino <- nino_raw |>
 
 # X ----------------------------------------------------------------------------
 saveRDS(object = nino,
-        file = here("data", "raw", "annual_nino34.rds"))
+        file = here("data", "raw", "environmental", "annual_nino34.rds"))

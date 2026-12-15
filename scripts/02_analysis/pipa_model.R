@@ -23,7 +23,7 @@ library(gt)
 
 # Filtered RFMO Data
 pipa_data <- readRDS("data/processed/pipa_rasterized.rds")
-nino <- readRDS("data/raw/annual_nino34.rds")
+nino <- readRDS("data/raw/environmental/annual_nino34.rds")
 
 ## Prepare data ----------------------------------------------------------------
 
